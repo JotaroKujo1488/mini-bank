@@ -1,0 +1,11 @@
+node_modules/
+coverage/
+.openai/
+.vscode/
+.env
+*.db
+.cache/
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
