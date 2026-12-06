@@ -9,8 +9,11 @@ coverage/
 *.sqlite
 *.sqlite-*
 private-data/
+**/private-data/
 runtime/
+**/runtime/
 tools/*.exe
+**/tools/*.exe
 .cache/
 .DS_Store
 Thumbs.db

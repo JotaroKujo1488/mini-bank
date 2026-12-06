@@ -18,7 +18,9 @@ The demo link uses temporary browser storage for the session. Its sample progres
 
 ## Run locally
 
-Python 3 can serve the static demo from the project root:
+The public GitHub Pages version is a static demo. To run the complete local version with the SQLite-backed account area and optional Ollama assistant, see [`self-hosted/README.md`](self-hosted/README.md).
+
+For a quick local preview of the static demo, Python 3 can serve `dist/` from the project root:
 
 ```sh
 python -m http.server 8000 --directory dist
@@ -31,8 +33,9 @@ Then open `http://localhost:8000` in a browser. The service worker requires `loc
 ```text
 dist/                         Static browser app published by GitHub Pages
 .github/workflows/deploy.yml  Publishes dist/ when main is updated
+self-hosted/                  Full local server version and setup instructions
 ```
 
 ## Data and limitations
 
-All balances and rates are fictional; there is no bank connection, real payment, or live market data. Progress is kept in the visitor's browser and is not uploaded to a server. The separate server-account and Ollama assistant functions from the full local package are not included in this static Pages demo.
+All balances and rates are fictional; there is no bank connection, real payment, or live market data. The Pages demo keeps progress in the visitor's browser and does not upload it to a server. Its server-account and Ollama assistant functions are available only in the separately documented local version.
