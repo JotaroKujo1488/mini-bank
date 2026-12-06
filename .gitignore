@@ -1,9 +1,16 @@
 node_modules/
+.venv/
+__pycache__/
 coverage/
 .openai/
 .vscode/
 .env
 *.db
+*.sqlite
+*.sqlite-*
+private-data/
+runtime/
+tools/*.exe
 .cache/
 .DS_Store
 Thumbs.db
